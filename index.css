@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --color-burgundy: #6b111e;
+  --color-burgundy-dark: #470b14;
+  --color-gold: #D4AF37;
+  --color-gold-light: #f3e5ab;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-neutral-50 text-neutral-900;
+  }
+}
+
+.fabric-texture {
+  background-image: radial-gradient(var(--color-gold) 0.5px, transparent 0.5px);
+  background-size: 20px 20px;
+  opacity: 0.05;
+}
+
+.glass-nav {
+  @apply bg-white/80 backdrop-blur-md border-b border-neutral-200;
+}
+
+.section-padding {
+  @apply py-20 px-6 md:px-12 lg:px-24;
+}
